@@ -1,0 +1,200 @@
+{
+  "versions": {
+    "qiskit": "2.6.3",
+    "qiskit_aer": "0.18.4",
+    "python": "3.12.7"
+  },
+  "clean_run": {
+    "num_qubits": 512,
+    "eve_present": false,
+    "eve_intercept_prob": 1.0,
+    "eve_intercepted_count": 0,
+    "sifted_key_length": 265,
+    "sifting_efficiency": 0.5176,
+    "sample_size": 66,
+    "sample_errors": 0,
+    "estimated_qber": 0.0,
+    "true_sifted_qber": 0.0,
+    "qber_threshold": 0.11,
+    "channel_compromised": false,
+    "final_key_length": 199,
+    "final_key_match_rate": 1.0,
+    "seed": 42
+  },
+  "clean_preview": {
+    "alice_bits": "0110010100111111",
+    "alice_bases": "xxx+x++x+++x++x+",
+    "bob_bases": "x+++x+++x++xx++x",
+    "bob_results": "0000010100110111"
+  },
+  "eve_run": {
+    "num_qubits": 512,
+    "eve_present": true,
+    "eve_intercept_prob": 1.0,
+    "eve_intercepted_count": 512,
+    "sifted_key_length": 265,
+    "sifting_efficiency": 0.5176,
+    "sample_size": 66,
+    "sample_errors": 12,
+    "estimated_qber": 0.1818,
+    "true_sifted_qber": 0.2491,
+    "qber_threshold": 0.11,
+    "channel_compromised": true,
+    "final_key_length": 199,
+    "final_key_match_rate": 0.7286,
+    "seed": 42
+  },
+  "otp_demo": {
+    "original_message": "Quantum Secure 2026!",
+    "ciphertext_hex": "7F5829C41E25969430592125E311B18B0C66B081",
+    "decrypted_message": "Quantum Secure 2026!",
+    "key_bits_used": 160,
+    "key_bits_available": 199
+  },
+  "measurement_experiments": {
+    "shots": 1024,
+    "counts": {
+      "matched_no_eve": {
+        "0": 1024,
+        "1": 0
+      },
+      "mismatched_no_eve": {
+        "0": 537,
+        "1": 487
+      },
+      "eve_wrong_basis": {
+        "0": 536,
+        "1": 488
+      },
+      "matched_x_basis": {
+        "0": 0,
+        "1": 1024
+      }
+    }
+  },
+  "eve_sweep": {
+    "intercept_probs": [
+      0.0,
+      0.1,
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7,
+      0.8,
+      0.9,
+      1.0
+    ],
+    "mean_qber": [
+      0.0,
+      0.02086199990477412,
+      0.04333036625901944,
+      0.08650021726095844,
+      0.10928821864781649,
+      0.12938974652643684,
+      0.1582764526949319,
+      0.17710773032620009,
+      0.19776989966555186,
+      0.22423566543512408,
+      0.25077146732640687
+    ],
+    "std_qber": [
+      0.0,
+      0.005222167416474371,
+      0.008907395599350176,
+      0.011816051188794465,
+      0.013454563373247746,
+      0.028392246505019612,
+      0.011618285399970917,
+      0.013194609269127104,
+      0.009685244337221375,
+      0.01521212583737362,
+      0.021968360594160463
+    ],
+    "theoretical_qber": [
+      0.0,
+      0.025,
+      0.05,
+      0.075,
+      0.1,
+      0.125,
+      0.15,
+      0.175,
+      0.2,
+      0.225,
+      0.25
+    ],
+    "detection_rate": [
+      0.0,
+      0.0,
+      0.0,
+      0.4,
+      0.2,
+      0.8,
+      0.6,
+      0.8,
+      1.0,
+      1.0,
+      1.0
+    ],
+    "threshold": 0.11
+  },
+  "noise_study": {
+    "depolarizing_probs": [
+      0.0,
+      0.02,
+      0.05,
+      0.08,
+      0.12,
+      0.16,
+      0.2
+    ],
+    "readout_probs": [
+      0.0,
+      0.005,
+      0.0125,
+      0.02,
+      0.03,
+      0.04,
+      0.05
+    ],
+    "qber_no_eve_mean": [
+      0.0,
+      0.017780522238697142,
+      0.04694710877162213,
+      0.059038086071730445,
+      0.1056054145619363,
+      0.1522135020776325,
+      0.15158060493929443
+    ],
+    "qber_no_eve_std": [
+      0.0,
+      0.0018125325294797254,
+      0.006793441501228203,
+      0.00759523813817582,
+      0.01655465255679379,
+      0.020206410926368355,
+      0.011023287632633478
+    ],
+    "qber_with_eve_mean": [
+      0.2536919763306703,
+      0.25307058269814364,
+      0.2602624826435447,
+      0.29916119104753136,
+      0.3363981231166704,
+      0.3455347780304546,
+      0.34948139389558036
+    ],
+    "qber_with_eve_std": [
+      0.012981852746356496,
+      0.039627032153369005,
+      0.0212628365499262,
+      0.017784104310841733,
+      0.010764538370877458,
+      0.008843133254055703,
+      0.016843432360746053
+    ],
+    "threshold": 0.11
+  }
+}
